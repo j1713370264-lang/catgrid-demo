@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='34' r='22' fill='%23F2A65A' stroke='%232F2626' stroke-width='4'/><polygon points='14,24 18,8 28,18' fill='%23F2A65A' stroke='%232F2626' stroke-width='4'/><polygon points='50,24 46,8 36,18' fill='%23F2A65A' stroke='%232F2626' stroke-width='4'/></svg>" />
+    <title>猫格拼图 · CatGrid 样品原型</title>
+    <script type="module" crossorigin src="./assets/index-DtGxRBYz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-cWYdj1y-.css">
+  </head>
+  <body>
+    <canvas id="game-canvas"></canvas>
+
+    <header class="hud-top">
+      <div class="hud-left">
+        <div id="level-tabs" class="level-tabs"></div>
+        <span id="level-title" class="level-title">《第一次挤猫窝》</span>
+      </div>
+      <div class="hud-actions">
+        <button id="btn-undo" class="hud-btn" type="button" disabled>撤销</button>
+        <button id="btn-reset" class="hud-btn" type="button">重玩</button>
+        <button id="btn-hint" class="hud-btn accent" type="button">猫薄荷提示</button>
+        <button id="btn-sound" class="hud-btn" type="button">音效 开</button>
+      </div>
+    </header>
+
+    <div id="status-toast" class="status-toast" data-tone="normal">
+      轻点猫咪旋转 · 拖拽填满午后地毯
+    </div>
+
+    <div id="win-modal" class="win-modal hidden">
+      <div class="win-card">
+        <div class="win-badge">全员呼噜大合唱</div>
+        <h2 id="win-subtitle">全员呼噜满格通过</h2>
+        <p id="win-stats">放置步数 4 步 · 用时 12 秒</p>
+        <div class="win-buttons">
+          <button id="btn-win-replay" class="hud-btn" type="button">再拼一次</button>
+          <button id="btn-win-next" class="hud-btn primary" type="button">下一关</button>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
